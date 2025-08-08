@@ -1,0 +1,50 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "Level1.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "Level1.tmx": {
+            "scale": 2,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 217.5,
+                "y": 54.5
+            }
+        },
+        "StoneTile.tsx": {
+            "scaleInDock": 3,
+            "scaleInEditor": 1
+        },
+        "Tileset1.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 4
+        }
+    },
+    "last.imagePath": "D:/Git/TTA_JS/TileSet",
+    "map.height": 18,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 25,
+    "openFiles": [
+        "Level1.tmx",
+        "Tileset1.tsx"
+    ],
+    "project": "TTA_Map.tiled-project",
+    "recentFiles": [
+        "Tileset1.tsx",
+        "Level1.tmx",
+        "StoneTile.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.spacing": 0,
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}
